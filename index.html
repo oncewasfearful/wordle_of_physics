@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Physics Wordle </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Physics Wordle</h1>
+      <p class="sub">Guess the physics word — 6 attempts. Hints provided.</p>
+    </header>
+
+    <main>
+      <section class="hint-area">
+        <div id="hint">Hint will appear here</div>
+      </section>
+
+      <section id="board-area">
+        <div id="game-board" class="board"></div>
+      </section>
+
+      <section id="controls">
+        <div id="keyboard" class="keyboard"></div>
+      </section>
+
+      <div id="message" class="message" aria-live="polite"></div>
+
+      <div class="bottom-row">
+        <button id="nextBtn" class="btn">Next Word</button>
+        <button id="resetBtn" class="btn alt">Restart</button>
+      </div>
+      
+
+    </main>
+
+    <footer class="footer">
+      <small>Dynamic-length physics words. Animations inspired by Wordle.</small>
+    </footer>
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
